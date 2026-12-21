@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1026,50:1B2A6B,100:3B1D6E&height=220&section=header&text=Future%20AI%20Tools&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Shahzaib%20Ali%20Brohi%20%7C%20Building%20free%20AI%20tools%20for%20everyone&descAlignY=58&descSize=17" alt="Future AI Tools" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1026,50:1B2A6B,100:3B1D6E&height=220&section=header&text=Future%20AI%20Tools&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Shahzaib%20Ali%20Brohi%20%7C%20Building%20free%20AI%20tools%20for%20everyone&descAlignY=58&descSize=17" alt="Future AI Tools" width="100%" />
 
 ### Shahzaib Ali Brohi
 
@@ -79,6 +79,6 @@ A next-generation Android browser project focused on privacy, performance, and a
 
 **Future AI Tools** — *Code the future. Design beyond limits. Launch for everyone.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B1D6E,50:1B2A6B,100:0B1026&height=110&section=footer&animation=fadeIn" alt="Future AI Tools footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B1D6E,50:1B2A6B,100:0B1026&height=110&section=footer" alt="Future AI Tools footer" width="100%" />
 
 </div>
