@@ -8,8 +8,8 @@
 
 Building fast, accessible, browser-based AI tools for creators, students, and professionals.
 
-[![GitHub](https://img.shields.io/badge/GitHub-ShahzaibBrohi--collab-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ShahzaibBrohi-collab)
-[![Future AI Tools](https://img.shields.io/badge/Future_AI_Tools-1B2A6B?style=for-the-badge)](https://github.com/ShahzaibBrohi-collab)
+[![GitHub](https://img.shields.io/badge/GitHub-ShahzaibBrohi-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ShahzaibBrohi)
+[![Future AI Tools](https://img.shields.io/badge/Future_AI_Tools-1B2A6B?style=for-the-badge)](https://github.com/ShahzaibBrohi)
 
 </div>
 
@@ -32,7 +32,7 @@ I design and build practical AI products with a futuristic interface and a simpl
 A next-generation Android browser project focused on privacy, performance, and a modern browsing experience.
 
 - **Status:** In active development
-- **Repository:** [ShahzaibBrohi-collab/NextGen-Android-AntiDetect-Browser](https://github.com/ShahzaibBrohi-collab/NextGen-Android-AntiDetect-Browser) *(private while in development)*
+- **Repository:** [ShahzaibBrohi/NextGen-Android-AntiDetect-Browser](https://github.com/ShahzaibBrohi/NextGen-Android-AntiDetect-Browser) *(private while in development)*
 
 ---
 
@@ -68,8 +68,8 @@ A next-generation Android browser project focused on privacy, performance, and a
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ShahzaibBrohi-collab&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShahzaibBrohi-collab&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top languages" height="165" />
+<img src="https://github-readme-stats.vercel.app/api?username=ShahzaibBrohi&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub stats" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShahzaibBrohi&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top languages" height="165" />
 
 </div>
 
